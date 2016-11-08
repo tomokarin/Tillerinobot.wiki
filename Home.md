@@ -9,23 +9,22 @@ Tillerinobot 會參考你的BP(Best Performance)前十名來推薦玩家差不�
 
 * `!recommend`或`!r`：請Tillernobot 推薦你譜面以及顯示PP值。
 
-例如：`!r nomod` (推薦你的譜面不要加mod) 或 `!r dt` (推薦你的譜面一定要有Double Time)。
+例如：`!r` (推薦的譜面沒有任何限制)`!r nomod` (推薦的譜面不要加mod) 或 `!r dt` (推薦的譜面一定要有Double Time)。
 
-* `!with MODs`：在Tillernobot推薦的譜面中查詢增加了MODs後的PP值。例如：`!with HD`。
+![](http://i.imgur.com/hzRM5bQ.jpg)
 
-![](http://i.imgur.com/WeiOETc.jpg)
+* `/np`：顯示正在聽的該歌曲的PP值及相關資訊。
+* `!with MODs`：在你`/np`的該譜面中查詢增加了MODs後的PP值。例如：`!with HD`。
+
+![](http://i.imgur.com/pHBlKYI.jpg)
 
 * `!help`：顯示一個連結到[英文版維基](https://github.com/Tillerino/Tillerinobot/wiki)。
 * `!faq`：顯示一個連結到[英文版問與答](https://github.com/Tillerino/Tillerinobot/FAQ)。
-* `!reset`：重置Tillernobot推薦過的譜面，只有在Tillernobot推薦不出東西的時候再使用。
+* `!reset`：重置Tillerinobot推薦過的譜面，只有在Tillerinobot推薦不出東西的時候再使用。
 * `!complain`：抱怨你所遇到的問題。例如：`!complain _some reason_`。
-* `/np`：顯示正在聽的該歌曲的PP值以及相關資訊。
 
-![](http://i.imgur.com/ichyMgA.jpg)
-
-
-* `!acc [accuracy]`：顯示剛剛所查詢的該歌曲在某一個acc中所得的PP值。
+* `!acc [accuracy]`：顯示剛剛所查詢的歌曲在某一個acc值中所得的PP值。
 
 例如：`!acc 99.40` 或 `!acc 99.40 821x`(最高 821 combo) `1m`(1 miss)。
 
-![](http://i.imgur.com/7w4AcKn.jpg)
+![](http://i.imgur.com/lvL8RfP.jpg)
