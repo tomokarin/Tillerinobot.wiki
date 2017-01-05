@@ -1,1 +1,1 @@
-[img]https://na.cx/i/h623xXq.gif[/img]
+![](https://na.cx/i/h623xXq.gif)
