@@ -1,8 +1,6 @@
 #Tillerinobot Wiki 中文版
 原文版或有其他問題請參考：[Tillerinobot Wiki](https://github.com/Tillerino/Tillerinobot/wiki)
 
-![](http://i.imgur.com/DGEmiJz.gif)
-
 * `!set language your_language`：設定Tillernobot說其他語言。例如：`!set language 繁體中文`。
 
 ![](http://i.imgur.com/Aymmemw.jpg)
