@@ -3,7 +3,7 @@
 
 * `!set language your_language`：設定Tillernobot說其他語言。例如：`!set language 繁體中文`。
 
-![](http://i.imgur.com/Aymmemw.jpg)
+![](https://puu.sh/p2kba.jpg)
 
 Tillerinobot 會參考你的BP(Best Performance)前十名來推薦玩家差不多等級的譜面。 
 
