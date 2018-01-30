@@ -28,3 +28,5 @@ Tillerinobot 會參考你的BP(Best Performance)前十名來推薦玩家差不�
 例如：`!acc 99.40` 或 `!acc 99.40 821x`(最高 821 combo) `1m`(1 miss)。
 
 ![](http://i.imgur.com/lvL8RfP.jpg)
+
+Tillerino用法 pp機器人 pp查詢 pp設定
