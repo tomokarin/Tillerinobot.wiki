@@ -29,4 +29,6 @@ Tillerinobot 會參考你的BP(Best Performance)前十名來推薦玩家差不�
 
 ![](http://i.imgur.com/lvL8RfP.jpg)
 
+* `!u`：顯示上一次遊玩的成績和pp，並更新資料到 [osu!track](https://ameobea.me/osutrack/)。
+
 Tillerino用法 pp機器人 pp查詢 pp設定
