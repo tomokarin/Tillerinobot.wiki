@@ -1,6 +1,8 @@
 #Tillerinobot Wiki 中文版
 原文版或有其他問題請參考：[Tillerinobot Wiki](https://github.com/Tillerino/Tillerinobot/wiki)
 
+主要功能介紹
+
 * `!set language your_language`：設定Tillernobot說其他語言。例如：`!set language 繁體中文`。
 
 ![](https://puu.sh/p2kba.jpg)
