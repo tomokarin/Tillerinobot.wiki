@@ -1,6 +1,10 @@
 #Tillerinobot Wiki 中文版
 原文版或有其他問題請參考：[Tillerinobot Wiki](https://github.com/Tillerino/Tillerinobot/wiki)
 
+Tillerino 是一個 osu!上的機器人，他最主要的功能是在遊戲中 /np 密語給他的話，就能夠給你該張圖的pp值以及所需的acc(準確率)。
+
+但它可不僅僅只有這個功能唷! 下面列出了它所有可以做到的事情，也給平常只用來查詢pp的玩家能夠有更多的選擇。
+
 主要功能介紹
 
 * `!set language your_language`：設定Tillernobot說其他語言。例如：`!set language 繁體中文`。
